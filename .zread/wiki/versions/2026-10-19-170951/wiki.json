@@ -1,0 +1,211 @@
+{
+  "id": "2026-10-19-170951",
+  "generated_at": "2026-10-19T09:09:51.0548043Z",
+  "language": "zh",
+  "pages": [
+    {
+      "slug": "1-xiang-mu-gai-lan-mian-xiang-zhen-shi-gong-cheng-de-ai-bian-ma-ji-neng-ji",
+      "title": "项目概览：面向真实工程的 AI 编码技能集",
+      "file": "1-xiang-mu-gai-lan-mian-xiang-zhen-shi-gong-cheng-de-ai-bian-ma-ji-neng-ji.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "2-kuai-su-kai-shi-ge-dai-li-an-zhuang-yu-ci-xing-chu-shi-hua",
+      "title": "快速开始：各代理安装与一次性初始化",
+      "file": "2-kuai-su-kai-shi-ge-dai-li-an-zhuang-yu-ci-xing-chu-shi-hua.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "3-ji-neng-fen-lei-yu-mu-lu-dao-hang-wu-ge-tong-yu-promoted-ji-he",
+      "title": "技能分类与目录导航：五个桶与 promoted 集合",
+      "file": "3-ji-neng-fen-lei-yu-mu-lu-dao-hang-wu-ge-tong-yu-promoted-ji-he.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "4-ask-matt-ji-neng-lu-you-qi-yu-quan-ju-di-tu",
+      "title": "ask-matt：技能路由器与全局地图",
+      "file": "4-ask-matt-ji-neng-lu-you-qi-yu-quan-ju-di-tu.md",
+      "section": "入门指南",
+      "level": "Beginner"
+    },
+    {
+      "slug": "5-ji-neng-pou-xi-skill-md-frontmatter-yu-openai-yaml-yuan-shu-ju",
+      "title": "技能剖析：SKILL.md、frontmatter 与 openai.yaml 元数据",
+      "file": "5-ji-neng-pou-xi-skill-md-frontmatter-yu-openai-yaml-yuan-shu-ju.md",
+      "section": "深入解析",
+      "group": "仓库架构与治理",
+      "level": "Beginner"
+    },
+    {
+      "slug": "6-diao-yong-mo-xing-yong-hu-diao-yong-yu-mo-xing-diao-yong-de-fen-jie",
+      "title": "调用模型：用户调用与模型调用的分界",
+      "file": "6-diao-yong-mo-xing-yong-hu-diao-yong-yu-mo-xing-diao-yong-de-fen-jie.md",
+      "section": "深入解析",
+      "group": "仓库架构与治理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "7-ji-neng-jian-diao-yong-yu-yi-lai-yue-ding-skill-tool-xian-shi-diao-yong-gui-ze",
+      "title": "技能间调用与依赖约定：Skill tool 显式调用规则",
+      "file": "7-ji-neng-jian-diao-yong-yu-yi-lai-yue-ding-skill-tool-xian-shi-diao-yong-gui-ze.md",
+      "section": "深入解析",
+      "group": "仓库架构与治理",
+      "level": "Advanced"
+    },
+    {
+      "slug": "8-fan-wei-zhi-li-yu-fa-bu-liu-cheng-scope-men-jian-out-of-scope-changesets-yu-ci",
+      "title": "范围治理与发布流程：SCOPE 门槛、.out-of-scope、changesets 与 CI",
+      "file": "8-fan-wei-zhi-li-yu-fa-bu-liu-cheng-scope-men-jian-out-of-scope-changesets-yu-ci.md",
+      "section": "深入解析",
+      "group": "仓库架构与治理",
+      "level": "Advanced"
+    },
+    {
+      "slug": "9-grilling-yuan-yu-she-ji-shu-qian-yan-yu-lun-ci-ti-wen",
+      "title": "grilling 原语：设计树、前沿与轮次提问",
+      "file": "9-grilling-yuan-yu-she-ji-shu-qian-yan-yu-lun-ci-ti-wen.md",
+      "section": "深入解析",
+      "group": "质询与共享语言（对齐层）",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "10-grill-me-yu-grill-with-docs-wu-zhuang-tai-yu-you-zhuang-tai-zhi-xun",
+      "title": "grill-me 与 grill-with-docs：无状态与有状态质询",
+      "file": "10-grill-me-yu-grill-with-docs-wu-zhuang-tai-yu-you-zhuang-tai-zhi-xun.md",
+      "section": "深入解析",
+      "group": "质询与共享语言（对齐层）",
+      "level": "Beginner"
+    },
+    {
+      "slug": "11-domain-modeling-gou-jian-glossary-md-ci-hui-biao-yu-adr",
+      "title": "domain-modeling：构建 GLOSSARY.md 词汇表与 ADR",
+      "file": "11-domain-modeling-gou-jian-glossary-md-ci-hui-biao-yu-adr.md",
+      "section": "深入解析",
+      "group": "质询与共享语言（对齐层）",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "12-to-spec-yu-to-tickets-cong-dui-hua-dao-gui-ge-yu-zhui-zong-zi-dan-gong-dan-tu",
+      "title": "to-spec 与 to-tickets：从对话到规格与追踪子弹工单图",
+      "file": "12-to-spec-yu-to-tickets-cong-dui-hua-dao-gui-ge-yu-zhui-zong-zi-dan-gong-dan-tu.md",
+      "section": "深入解析",
+      "group": "工程主流程：从想法到发布",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "13-implement-yu-implement-spec-dan-gong-dan-shi-xian-yu-jiu-xu-qian-yan-bing-xing-bian-pai",
+      "title": "implement 与 implement-spec：单工单实现与就绪前沿并行编排",
+      "file": "13-implement-yu-implement-spec-dan-gong-dan-shi-xian-yu-jiu-xu-qian-yan-bing-xing-bian-pai.md",
+      "section": "深入解析",
+      "group": "工程主流程：从想法到发布",
+      "level": "Advanced"
+    },
+    {
+      "slug": "14-tdd-hong-lu-xun-huan-jie-feng-yue-ding-yu-ce-shi-fan-mo-shi",
+      "title": "tdd：红绿循环、接缝约定与测试反模式",
+      "file": "14-tdd-hong-lu-xun-huan-jie-feng-yue-ding-yu-ce-shi-fan-mo-shi.md",
+      "section": "深入解析",
+      "group": "工程主流程：从想法到发布",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "15-code-review-yu-pr-shuang-zhou-shen-cha-biao-zhun-gui-ge-yu-pr-xing-tai",
+      "title": "code-review 与 pr：双轴审查（标准 + 规格）与 PR 形态",
+      "file": "15-code-review-yu-pr-shuang-zhou-shen-cha-biao-zhun-gui-ge-yu-pr-xing-tai.md",
+      "section": "深入解析",
+      "group": "工程主流程：从想法到发布",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "16-retro-yu-wizard-huan-jing-fu-pan-gai-jin-yu-ren-gong-bu-zou-xiang-dao",
+      "title": "retro 与 wizard：环境复盘改进与人工步骤向导",
+      "file": "16-retro-yu-wizard-huan-jing-fu-pan-gai-jin-yu-ren-gong-bu-zou-xiang-dao.md",
+      "section": "深入解析",
+      "group": "工程主流程：从想法到发布",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "17-diagnosing-bugs-jin-fan-kui-huan-qu-dong-de-zhen-duan-ji-lu",
+      "title": "diagnosing-bugs：紧反馈环驱动的诊断纪律",
+      "file": "17-diagnosing-bugs-jin-fan-kui-huan-qu-dong-de-zhen-duan-ji-lu.md",
+      "section": "深入解析",
+      "group": "旁路工作流：按需介入的入口",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "18-triage-fen-zhen-jiao-se-zhuang-tai-ji-yu-biao-qian-ying-she",
+      "title": "triage：分诊角色状态机与标签映射",
+      "file": "18-triage-fen-zhen-jiao-se-zhuang-tai-ji-yu-biao-qian-ying-she.md",
+      "section": "深入解析",
+      "group": "旁路工作流：按需介入的入口",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "19-wayfinder-jue-ce-di-tu-mi-wu-ji-zhi-yu-duo-hui-hua-tui-jin",
+      "title": "wayfinder：决策地图、迷雾机制与多会话推进",
+      "file": "19-wayfinder-jue-ce-di-tu-mi-wu-ji-zhi-yu-duo-hui-hua-tui-jin.md",
+      "section": "深入解析",
+      "group": "旁路工作流：按需介入的入口",
+      "level": "Advanced"
+    },
+    {
+      "slug": "20-research-yu-prototype-hou-tai-diao-cha-dai-li-yu-ci-xing-yuan-xing",
+      "title": "research 与 prototype：后台调查代理与一次性原型",
+      "file": "20-research-yu-prototype-hou-tai-diao-cha-dai-li-yu-ci-xing-yuan-xing.md",
+      "section": "深入解析",
+      "group": "旁路工作流：按需介入的入口",
+      "level": "Beginner"
+    },
+    {
+      "slug": "21-improve-codebase-architecture-yu-codebase-design-shen-du-mo-kuai-ti-jian",
+      "title": "improve-codebase-architecture 与 codebase-design：深度模块体检",
+      "file": "21-improve-codebase-architecture-yu-codebase-design-shen-du-mo-kuai-ti-jian.md",
+      "section": "深入解析",
+      "group": "旁路工作流：按需介入的入口",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "22-handoff-yu-jie-duan-bian-jie-wu-xuan-xiang-shang-xia-wen-wei-sheng-jue-ce",
+      "title": "handoff 与阶段边界：五选项上下文卫生决策",
+      "file": "22-handoff-yu-jie-duan-bian-jie-wu-xuan-xiang-shang-xia-wen-wei-sheng-jue-ce.md",
+      "section": "深入解析",
+      "group": "生产力与上下文管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "23-teach-to-questionnaire-yu-wait-what-ri-chang-fei-bian-ma-gong-zuo-liu",
+      "title": "teach、to-questionnaire 与 wait-what：日常非编码工作流",
+      "file": "23-teach-to-questionnaire-yu-wait-what-ri-chang-fei-bian-ma-gong-zuo-liu.md",
+      "section": "深入解析",
+      "group": "生产力与上下文管理",
+      "level": "Beginner"
+    },
+    {
+      "slug": "24-writing-for-agents-wei-dai-li-er-xie-de-wen-dang-gui-fan",
+      "title": "writing-for-agents：为代理而写的文档规范",
+      "file": "24-writing-for-agents-wei-dai-li-er-xie-de-wen-dang-gui-fan.md",
+      "section": "深入解析",
+      "group": "生产力与上下文管理",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "25-wen-dang-ye-mian-mo-ban-gu-ding-kuang-jia-jue-dui-lian-jie-yu-fa-bu-yue-ding",
+      "title": "文档页面模板：固定框架、绝对链接与发布约定",
+      "file": "25-wen-dang-ye-mian-mo-ban-gu-ding-kuang-jia-jue-dui-lian-jie-yu-fa-bu-yue-ding.md",
+      "section": "深入解析",
+      "group": "文档与语言实践",
+      "level": "Intermediate"
+    },
+    {
+      "slug": "26-cang-ku-zi-shen-de-gong-xiang-yu-yan-shi-jian-glossary-md-yu-wu-po-zhe-hao-xie-zuo-gui-fan",
+      "title": "仓库自身的共享语言实践：GLOSSARY.md 与无破折号写作规范",
+      "file": "26-cang-ku-zi-shen-de-gong-xiang-yu-yan-shi-jian-glossary-md-yu-wu-po-zhe-hao-xie-zuo-gui-fan.md",
+      "section": "深入解析",
+      "group": "文档与语言实践",
+      "level": "Beginner"
+    }
+  ]
+}
